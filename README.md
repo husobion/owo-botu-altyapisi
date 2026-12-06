@@ -1,0 +1,2 @@
+# owo-botu-altyapisi
+OWO BOTU ALTYAPISI PYTHONLA YAPILDI
